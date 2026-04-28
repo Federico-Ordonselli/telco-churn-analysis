@@ -88,4 +88,4 @@ A consistent red color scale across all views makes severity comparable at a gla
 ## About me
 
 **Federico Ordonselli** — aspiring data analyst with a background in aviation security.
-🔗 [LinkedIn](www.linkedin.com/in/federico-ordonselli-aa7363226)
+🔗 [LinkedIn](https://www.linkedin.com/in/federico-ordonselli-aa7363226)
